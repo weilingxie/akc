@@ -1,7 +1,7 @@
-@import "../../design-tokens/css-variables.scss";
+@use "../../design-tokens/css-variables.scss";
 
 .landing {
-  background-image: url("../../assets/images/background2.jpg");
+  background-image: url("./assets/images/background2.jpg");
   background-position: center bottom; /* Center the image */
   background-repeat: no-repeat; /* Do not repeat the image */
   background-size: cover; /* Resize the background image to cover the entire container */

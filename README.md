@@ -24,6 +24,7 @@ https://www.figma.com/file/gpwgIDfeUYBbABmrhcvUKGU9/AKC-Website---Desktop?node-i
 Auckland Kendo Club Website uses a number of open source projects to work properly:
 
 * [ReactJS] - HTML enhanced for web apps!
+* [Webpack] - development server and production bundler
 * [HTML5] - Latest html version
 * [CSS3] - for styling
 * [SASS] - make styling easier
@@ -32,13 +33,13 @@ Auckland Kendo Club Website uses a number of open source projects to work proper
 
 ### Installation
 
-AKC requires [Node.js](https://nodejs.org/) v4+ to run.
+AKC requires [Node.js](https://nodejs.org/) v26.15.1 and npm to run. The repository pins this version in `.nvmrc`; with nvm installed, run `nvm install` and `nvm use` from the project directory.
 
 #### Install the dependencies
 
 ```sh
 $ cd akc
-$ npm install -d
+$ npm install
 ```
 
 #### Config file
@@ -64,7 +65,7 @@ Copy config.temp.json to config.json, and edit it accordingly
 $ npm start
 ```
 
-This start the application locally, it can be accessed by this url:  http://localhost:3000/akc
+This starts the webpack development server. The app is available at http://localhost:3000/.
 
 
 #### Build static files for production

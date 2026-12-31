@@ -1,14 +1,14 @@
-@import "./components/Header/Header.scss";
-@import "./components/Navbar/Navbar.scss";
-@import "./components/Landing/Landing.scss";
-@import "./components/UpcomingEvent/UpcomingEvent.scss";
-@import "./components/Instructors/Instructors.scss";
-@import "./components/Schedule/Schedule.scss";
-@import "./components/Pricing/Pricing.scss";
-@import "./components/AboutUs/AboutUs.scss";
-@import "./components/ContactUs/ContactUs.scss";
-@import "./components/Footer/Footer.scss";
-@import "./components/Calendar/Calendar.scss";
+@use "./components/Header/Header.scss";
+@use "./components/Navbar/Navbar.scss";
+@use "./components/Landing/Landing.scss";
+@use "./components/UpcomingEvent/UpcomingEvent.scss";
+@use "./components/Instructors/Instructors.scss";
+@use "./components/Schedule/Schedule.scss";
+@use "./components/Pricing/Pricing.scss";
+@use "./components/AboutUs/AboutUs.scss";
+@use "./components/ContactUs/ContactUs.scss";
+@use "./components/Footer/Footer.scss";
+@use "./components/Calendar/Calendar.scss";
 
 *,
 *::before,
