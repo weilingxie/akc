@@ -1,4 +1,4 @@
-import * as emailjs from "emailjs-com";
+import * as emailjs from "@emailjs/browser";
 import getConfig from "../helpers/getConfig";
 
 const sendEmail = async (email, phone, question) => {
