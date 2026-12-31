@@ -33,7 +33,7 @@ Auckland Kendo Club Website uses a number of open source projects to work proper
 
 ### Installation
 
-AKC requires [Node.js](https://nodejs.org/) and npm to run.
+AKC requires [Node.js](https://nodejs.org/) v26.15.1 and npm to run. The repository pins this version in `.nvmrc`; with nvm installed, run `nvm install` and `nvm use` from the project directory.
 
 #### Install the dependencies
 
