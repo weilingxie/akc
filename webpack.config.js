@@ -36,6 +36,10 @@ module.exports = {
           from: path.resolve(__dirname, "public"),
           to: ".",
         },
+        {
+          from: path.resolve(__dirname, "src/CNAME"),
+          to: ".",
+        },
       ],
     }),
   ],
